@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors -->
+    <color name="primary">#0D6EFD</color>
+    <color name="primary_dark">#0A58CA</color>
+    <color name="primary_container">#1A2B4C</color>
+    <color name="accent">#00D2FF</color>
+
+    <!-- Signal Quality Colors -->
+    <!-- Bagus (Good) - Hijau -->
+    <color name="signal_good">#10B981</color>
+    <color name="signal_good_bg">#1A10B981</color>
+    <!-- Sedang (Moderate) - Kuning -->
+    <color name="signal_moderate">#F59E0B</color>
+    <color name="signal_moderate_bg">#1AF59E0B</color>
+    <!-- Buruk (Poor) - Merah -->
+    <color name="signal_poor">#EF4444</color>
+    <color name="signal_poor_bg">#1AEF4444</color>
+
+    <!-- UI Backgrounds and Surfaces -->
+    <color name="bg_dark">#0F172A</color>
+    <color name="surface_dark">#1E293B</color>
+    <color name="surface_card">#24334D</color>
+    <color name="surface_card_border">#334155</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+
+    <!-- Speed test accents -->
+    <color name="gauge_download">#38BDF8</color>
+    <color name="gauge_upload">#A855F7</color>
+    <color name="gauge_ping">#34D399</color>
+
+    <!-- Basic -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

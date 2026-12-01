@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_signal"
+        android:icon="@drawable/ic_signal"
+        android:title="Sinyal &amp; Indikator" />
+    <item
+        android:id="@+id/nav_band"
+        android:icon="@drawable/ic_cell_tower"
+        android:title="LTE / 5G Band" />
+    <item
+        android:id="@+id/nav_speed"
+        android:icon="@drawable/ic_speedometer"
+        android:title="Speed Test" />
+</menu>
